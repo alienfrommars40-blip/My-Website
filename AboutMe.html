@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Me</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+
+<style>
+
+html { scroll-behavior: smooth; }
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+    padding-top:140px;
+}
+
+header{
+    background:rgba(15,23,42,0.85);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+header table{
+    width:100%;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav ul li{
+    display:inline;
+    margin-right:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    font-weight:600;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.sub-menu{
+    background:rgba(30,41,59,0.92);
+    backdrop-filter:blur(8px);
+    padding:12px;
+    text-align:center;
+    position:fixed;
+    top:78px;
+    left:0;
+    width:100%;
+    z-index:999;
+    box-shadow:0 4px 10px rgba(0,0,0,0.25);
+}
+
+.sub-menu ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.sub-menu ul li{
+    display:inline;
+    margin:0 20px;
+}
+
+.sub-menu ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.sub-menu ul li a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:80px;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+h1,h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.about-table{
+    width:100%;
+}
+
+.about-text{
+    padding-right:40px;
+    text-align:justify;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.about-image img{
+    width:400px;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+.about-image img:hover{
+    transform:scale(1.05);
+}
+
+.calendar{
+    margin:auto;
+    width:350px;
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.calendar table{
+    width:100%;
+    text-align:center;
+    border-collapse:collapse;
+}
+
+.calendar td{
+    padding:8px;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.birthday{
+    background:#38bdf8;
+    color:#0f172a;
+    font-weight:bold;
+}
+
+.fade{
+    opacity:0;
+    transition:1s;
+}
+
+.show{
+    opacity:1;
+}
+
+.carousel-item img{
+    border:2px solid rgba(255,255,255,0.15);
+    box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+.card{
+    background:rgba(255,255,255,0.08) !important;
+    border:1px solid rgba(255,255,255,0.08) !important;
+    border-radius:18px;
+}
+
+.card:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.35);
+}
+
+.card h2,
+.card h4{
+    color:#38bdf8;
+}
+
+.card p{
+    color:#cbd5e1;
+}
+
+@media(max-width:768px){
+
+section{
+    padding:50px 20px;
+}
+
+.about-image img{
+    width:100%;
+    margin-top:20px;
+}
+
+.sub-menu ul li{
+    display:block;
+    margin:10px 0;
+}
+
+body{
+    padding-top:180px;
+}
+}
+
+</style>
+</head>
+
+<body>
+<script src="bootstrap-5.3.8-dist/js/bootstrap.js"> </script>
+
+<header>
+<table>
+<tr>
+<td class="logo">My Portfolio</td>
+<td align="right">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="AboutMe.html">AboutMe</a></li>
+<li><a href="Contact.html">Contact</a></li>
+</ul>
+</nav>
+</td>
+</tr>
+</table>
+</header>
+
+<div class="sub-menu">
+<ul>
+<li><a href="#Latest">Latest Updates</a></li>
+<li><a href="#Birthday">Birthday</a></li>
+<li><a href="#Educational">Educational Background</a></li>
+<li><a href="#Skills">Skills</a></li>
+</ul>
+</div>
+
+<section id="Latest" class="fade">
+<table class="about-table">
+<tr>
+<td class="about-text">
+<h1>Who Am I</h1>
+<p style="align-content: justify;">
+I am now 20 years old and currently studying at Apayao State College. I am taking up Bachelor of Science in Information Technology and I am already in my second year. Being an IT student is not easy, but I am doing my best to improve my skills every day. I am a simple boy who believes in working hard and staying humble. I may not know everything yet, but I am always willing to learn new things. Technology really interests me, especially when it comes to creating websites and solving computer problems.
+
+College life has taught me to be more responsible and independent. I am slowly building my confidence through projects and activities in school. I believe that success comes from patience, effort and determination. Even though I am still a student, I dream big and work step by step to achieve my goals. I am proud of how far I have come and excited about what the future holds for me.
+</p>
+</td>
+
+<td class="about-image">
+<img src="pic1.jpg" alt="My Photo">
+</td>
+</tr>
+</table>
+</section>
+
+<section id="Birthday">
+<h2>Birthday</h2>
+
+<div class="calendar">
+<h3 align="center">October 2005</h3>
+<table border="1">
+<tr>
+<td>Sun</td><td>Mon</td><td>Tue</td><td>Wed</td>
+<td>Thu</td><td>Fri</td><td>Sat</td>
+</tr>
+
+<tr>
+<td></td><td></td><td></td><td></td><td></td>
+<td>1</td><td>2</td>
+</tr>
+
+<tr>
+<td>3</td><td>4</td><td>5</td><td>6</td>
+<td>7</td>
+<td>8</td><td>9</td>
+</tr>
+
+<tr>
+<td>10</td><td>11</td><td>12</td><td>13</td>
+<td>14</td><td>15</td><td>16</td>
+</tr>
+
+<tr>
+<td>17</td><td>18</td><td>19</td><td>20</td>
+<td>21</td><td>22</td><td>23</td>
+</tr>
+
+<tr>
+<td>24</td><td>25</td><td>26</td><td>27</td>
+<td>28</td><td>29</td><td class="birthday">30</td>
+</tr>
+
+</table>
+</div>
+</section>
+
+<section id="Educational">
+<div class="container mt-5">
+<h2 class="text-center text-light mb-4">Educational Background</h2>
+
+<div id="eduCarousel" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#eduCarousel" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#eduCarousel" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#eduCarousel" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+
+<div class="carousel-item active text-center">
+<a href="Elementary.html" target="_blank">
+<img src="Central.jpg" class="d-block mx-auto img-fluid rounded" style="max-height:400px;">
+</a>
+<div class="mt-3 text-light">
+<h4>Elementary</h4>
+<p>Pudtol Central School</p>
+</div>
+</div>
+
+<div class="carousel-item text-center">
+<a href="HighSchool.html" target="_blank">
+<img src="SRS.jpg" class="d-block mx-auto img-fluid rounded" style="max-height:400px;">
+</a>
+<div class="mt-3 text-light">
+<h4>Secondary</h4>
+<p>Santo Rosario</p>
+</div>
+</div>
+
+<div class="carousel-item text-center">
+<a href="College.html" target="_blank">
+<img src="collegelogo.jpg" class="d-block mx-auto img-fluid rounded" style="max-height:400px;">
+</a>
+<div class="mt-3 text-light">
+<h4>College</h4>
+<p>Apayao State College</p>
+</div>
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#eduCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#eduCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+</div>
+</section>
+
+<section id="Skills">
+<h2>Skills</h2>
+
+<div class="container mt-5">
+<h2 class="text-center text-light mb-4">My Skills</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card text-light h-100">
+<img src="skill1.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h2>Adaptability</h2>
+<p>Ability to adjust quickly to new situations, tasks or challenges.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-light h-100">
+<img src="skill2.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h2>Decision Making</h2>
+<p>Ability to choose the best solution after thinking carefully.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-light h-100">
+<img src="skill3.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h2>Budgeting and Saving Money</h2>
+<p>Managing money wisely by planning expenses and saving for future needs.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card text-light h-100">
+<img src="skill4.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h2>Problem Solving</h2>
+<p>Ability to identify problems and find effective solutions.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card text-light h-100">
+<img src="skill5.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h2>Computer Literacy</h2>
+<p>Basic knowledge of using computers, software and the internet efficiently.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<script>
+window.addEventListener("scroll", function() {
+var section = document.querySelector(".fade");
+var position = section.getBoundingClientRect().top;
+var screen = window.innerHeight;
+
+if(position < screen - 100){
+section.classList.add("show");
+}
+});
+</script>
+
+</body>
+</html>
